@@ -213,6 +213,10 @@ router.get('/pages/motions', function(req, res, next) {
   res.render('components/motions',  { title: 'Motions', codes: codes.breadcrumb });
 });
 
+router.get('/pages/muse-test', function(req, res, next) {
+  res.render('components/muse-test',  { title: 'Muse Test' });
+});
+
 // Layout
 
 // Modules

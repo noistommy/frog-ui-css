@@ -1,0 +1,40 @@
+extends ../layout
+
+block title
+    title Muse Test | Frog UI CSS
+
+block contents
+    .page-wrapper
+        section#muse-test
+            .section-title
+                h1 Muse 전용 테스트
+                .section-desc
+                    p Muse가 수정 검증용으로 사용하는 페이지입니다. 상위 text-align 영향을 확인합니다.
+            .section-contents
+                each align in ['left', 'center', 'right']
+                    h4.contents-title= 'text-align: ' + align
+                    .ga-segment.float.round-m.attached
+                        .contents-wrapper(style='text-align:' + align + '; border:1px dashed #ccc; padding:16px;')
+                            p tag
+                            .ga-tag.label Standard
+                            .ga-tag.label.blue Label
+                            .ga-tag.kbd Ctrl
+                            hr
+                            p breadcrumb
+                            ul.ga-breadcrumb
+                                li
+                                    a(href='/') Home
+                                li
+                                    a(href='/') Page 1
+                                li.current
+                                    span Current
+                            hr
+                            p 비교: selectbox / input / checkbox (수정 완료)
+                            .ga-select-box
+                                select
+                                    option Select option
+                            .ga-input
+                                input(type='text' placeholder='Input text')
+                            label.ga-checkbox
+                                input(type='checkbox')
+                                | Checkbox label

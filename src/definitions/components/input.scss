@@ -15,6 +15,7 @@ $iconAreaOffset: 5px;
 
 .#{$ns} {
   &-input {
+    text-align: left;
     --radius: #{$baseInputRadius};
     position: relative;
     display: inline-flex;

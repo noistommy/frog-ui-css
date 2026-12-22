@@ -3143,6 +3143,7 @@ button.ga-button {
 }
 
 .ga-input {
+  text-align: left;
   --radius: 0.2857142857em;
   position: relative;
   display: inline-flex;
@@ -3644,6 +3645,7 @@ button.ga-button {
 }
 
 .ga-checkbox {
+  text-align: left;
   cursor: pointer;
   position: relative;
   display: inline-flex;
@@ -6568,6 +6570,7 @@ button.ga-button {
   --radius: 0.2857142857em;
   position: relative;
   font-size: 1em;
+  text-align: left;
   border-radius: var(--radius);
   display: inline-flex;
   flex-direction: column;
