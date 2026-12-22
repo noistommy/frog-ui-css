@@ -107,7 +107,7 @@ router.get('/pages/colors', function(req, res, next) {
 router.get('/pages/utilities', function(req, res, next) {
   res.render('components/mdTemp',  {
     title: 'Utilities' ,
-    document:  getHtmlContents('utilities', req.cookies.lang || default_lang``)
+    document:  getHtmlContents('utilities', req.cookies.lang || default_lang)
   });
 });
 
@@ -211,6 +211,10 @@ router.get('/pages/breadcrumb', function(req, res, next) {
 
 router.get('/pages/motions', function(req, res, next) {
   res.render('components/motions',  { title: 'Motions', codes: codes.breadcrumb });
+});
+
+router.get('/pages/muse-test', function(req, res, next) {
+  res.render('components/muse-test',  { title: 'Muse Test' });
 });
 
 // Layout
