@@ -3663,6 +3663,7 @@ button.ga-button {
 }
 
 .ga-checkbox {
+  color: var(--txt);
   text-align: left;
   cursor: pointer;
   position: relative;
@@ -3756,6 +3757,7 @@ button.ga-button {
 }
 
 .ga-switch {
+  color: var(--txt);
   display: inline-block;
   flex-shrink: 0;
 }
@@ -6312,7 +6314,7 @@ button.ga-button {
   padding: 0.2857142857em 0.4285714286em;
   border-radius: 1.1428571429em;
   background-color: var(--hover-suf);
-  /*color: #ffffff;*/
+  color: var(--txt);
   /*text-shadow: 0 0 2px #909090;*/
   position: absolute;
   z-index: 999;
@@ -6657,6 +6659,7 @@ button.ga-button {
   display: none;
   position: absolute;
   background-color: var(--bgc);
+  color: var(--txt);
   z-index: 999;
   border: 1px solid var(--brd);
   border-radius: 1.2142857143em;
@@ -6985,6 +6988,7 @@ button.ga-button {
 }
 .ga-tabs .tab-menu .tab-item {
   flex-shrink: 0;
+  color: var(--txt);
   cursor: pointer;
   display: inline-block;
   padding: 0.7142857143em 1.1428571429em 0.7142857143em;

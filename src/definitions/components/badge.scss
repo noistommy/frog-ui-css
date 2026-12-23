@@ -15,7 +15,7 @@
     padding: $badgePadding;
     border-radius: $badgeBorderRadius;
     background-color: $hoverButtonBg;
-    /*color: #ffffff;*/
+    color: var(--txt);
     /*text-shadow: 0 0 2px #909090;*/
     position: absolute;
     z-index: 999;

@@ -38,3 +38,43 @@ block contents
                             label.ga-checkbox
                                 input(type='checkbox')
                                 | Checkbox label
+                h4.contents-title 상위 color 영향 (primary 버튼 안)
+                .ga-segment.float.round-m.attached
+                    .contents-wrapper(style='border:1px dashed #ccc; padding:16px;')
+                        p primary 버튼 + badge / tag / checkbox
+                        button.ga-button.primary(style='position:relative; margin-right:24px;') Primary
+                            span.ga-badge 3
+                        button.ga-button.primary(style='margin-right:24px;') Primary
+                            span.ga-tag.label Tag
+                        .ga-button.primary(style='margin-right:24px;')
+                            label.ga-checkbox
+                                input(type='checkbox')
+                                | Checkbox
+                        hr
+                        p 어두운 배경 + tabs
+                        div(style='background:#222; color:#fff; padding:16px;')
+                            .ga-tabs
+                                .tab-menu
+                                    .tab-item.active Active
+                                    .tab-item Tab 2
+                                    .tab-item Tab 3
+                h4.contents-title 상위 color 영향 (switch / selectbox 메뉴)
+                .ga-segment.float.round-m.attached
+                    .contents-wrapper(style='border:1px dashed #ccc; padding:16px;')
+                        p 어두운 배경 + switch 라벨
+                        div(style='background:#222; color:#fff; padding:16px;')
+                            label.ga-switch.slide(data-label='Label Text')
+                                input(type='checkbox', checked)
+                                span.switch
+                        hr
+                        p 어두운 배경 + selectbox dropdown (클릭해서 메뉴 열기)
+                        div(style='background:#222; color:#fff; padding:16px; min-height:220px;')
+                            .ga-select-box.dropdown(fr-collapse)
+                                .selected-item
+                                    .default-text option 1
+                                        i.icon.xi-angle-down
+                                .select-menu
+                                    .ga-list.selection.bg(fr-select)
+                                        .item.option-item option 1
+                                        .item.option-item option 2
+                                        .item.option-item option 3
