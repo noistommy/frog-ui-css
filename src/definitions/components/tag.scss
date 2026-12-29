@@ -47,11 +47,11 @@ $tagHeight: 1.8em;
       &.icon i {
         line-height: 1.8em;
       }
-      i.icon.left {
+      i.icon, svg.icon.left {
         margin-right: 0.4em;
         margin-left: -0.4em;
       }
-      i.icon.right {
+      i.icon, svg.icon.right {
         margin-left: 0.4em;
         margin-right: -0.4em;
       }

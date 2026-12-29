@@ -130,7 +130,7 @@
                 padding: $compactVerticalPadding;
             }
         }
-        i.icon {
+        i.icon, svg.icon {
             // height: 0.85em;
             margin: 0;
             text-align: center;
@@ -190,7 +190,7 @@
         }
         &.mini {
             padding: $verticalPadding;
-            // i.icon {
+            // i.icon, svg.icon {
             //     margin-right: 5px;
             // }
         }

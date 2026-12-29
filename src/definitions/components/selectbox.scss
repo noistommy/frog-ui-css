@@ -33,7 +33,7 @@
         color: #333;
       }
     }
-    & > i.icon {
+    & > i.icon, & > svg.icon {
       position: absolute;
       height: 2em;
       width: 2em;
@@ -54,8 +54,8 @@
   &.show,
   &.open {
     .selected-item.right,
-    select + i.icon {
-      i.icon {
+    select + i.icon, select + svg.icon {
+      i.icon, svg.icon {
         transform: translate(-5px, -50%) rotate(180deg);
       }
     }
@@ -179,13 +179,13 @@
     &:hover {
       border-color: #c0c4cc;
     }
-    & + i.icon {
+    & + i.icon, & + svg.icon {
       top: 50%;
       transform: translate(-5px, -50%);
       opacity: .5;
     }
   }
-  i.icon {
+  i.icon, svg.icon {
     position: absolute;
     top: 0;
     right: 0;

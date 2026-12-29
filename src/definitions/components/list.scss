@@ -37,7 +37,7 @@ $listItemCompactPadding: calc($listItemPadding * 0.5);
       color: #909090;
       padding: 0;
     }
-    i.icon {
+    i.icon, svg.icon {
       margin-right: 10px;
     }
     .btn-set {
