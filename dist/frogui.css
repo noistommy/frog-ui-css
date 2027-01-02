@@ -2163,7 +2163,7 @@ h5, .h5 {
 .ga-button.compact.icon {
   padding: 0.4285714286em;
 }
-.ga-button i.icon {
+.ga-button i.icon, .ga-button svg.icon {
   margin: 0;
   text-align: center;
   font-size: 1em;
@@ -3177,19 +3177,19 @@ button.ga-button {
 .ga-input input:focus::placeholder, .ga-input textarea:focus::placeholder, .ga-input .input:focus::placeholder {
   opacity: 1;
 }
-.ga-input input:focus + i.icon.clear-btn, .ga-input textarea:focus + i.icon.clear-btn, .ga-input .input:focus + i.icon.clear-btn {
+.ga-input input:focus + i.icon, .ga-input input:focus + svg.icon.clear-btn, .ga-input textarea:focus + i.icon, .ga-input textarea:focus + svg.icon.clear-btn, .ga-input .input:focus + i.icon, .ga-input .input:focus + svg.icon.clear-btn {
   pointer-events: auto;
   border-radius: 50%;
   background-color: var(--base-color);
   opacity: 1;
   z-index: 100;
 }
-.ga-input input:focus + i.icon.clear-btn.disabled, .ga-input textarea:focus + i.icon.clear-btn.disabled, .ga-input .input:focus + i.icon.clear-btn.disabled {
+.ga-input input:focus + i.icon.disabled, .ga-input input:focus + svg.icon.clear-btn.disabled, .ga-input textarea:focus + i.icon.disabled, .ga-input textarea:focus + svg.icon.clear-btn.disabled, .ga-input .input:focus + i.icon.disabled, .ga-input .input:focus + svg.icon.clear-btn.disabled {
   pointer-events: none;
   color: var(--base-hover-color);
   opacity: 1;
 }
-.ga-input input:focus + i.icon.clear-btn:hover, .ga-input textarea:focus + i.icon.clear-btn:hover, .ga-input .input:focus + i.icon.clear-btn:hover {
+.ga-input input:focus + i.icon:hover, .ga-input input:focus + svg.icon.clear-btn:hover, .ga-input textarea:focus + i.icon:hover, .ga-input textarea:focus + svg.icon.clear-btn:hover, .ga-input .input:focus + i.icon:hover, .ga-input .input:focus + svg.icon.clear-btn:hover {
   opacity: 1;
 }
 .ga-input input:focus ~ .ga-button, .ga-input textarea:focus ~ .ga-button, .ga-input .input:focus ~ .ga-button {
@@ -3301,7 +3301,7 @@ button.ga-button {
   right: 0;
   transform: translate(-50%, -50%);
 }
-.ga-input.icon > i.icon {
+.ga-input.icon > i.icon, .ga-input.icon > svg.icon {
   pointer-events: none;
   position: absolute;
   height: 2em;
@@ -3311,13 +3311,13 @@ button.ga-button {
   top: 50%;
   transform: translateY(-50%);
 }
-.ga-input.icon > i.icon:before {
+.ga-input.icon > i.icon:before, .ga-input.icon > svg.icon:before {
   position: absolute;
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
 }
-.ga-input.icon > i.icon.clear-btn {
+.ga-input.icon > i.icon.clear-btn, .ga-input.icon > svg.icon.clear-btn {
   right: 5px;
   transform: translate(0, -50%);
   font-size: 12px;
@@ -3328,36 +3328,36 @@ button.ga-button {
   padding-left: calc(2em + 5px) !important;
   padding-right: calc(2em + 5px) !important;
 }
-.ga-input.icon.both i.icon:first-child {
+.ga-input.icon.both i.icon:first-child, .ga-input.icon.both svg.icon:first-child {
   left: 5px;
   transform: translate(0, -50%);
 }
-.ga-input.icon.both i.icon:last-child {
+.ga-input.icon.both i.icon:last-child, .ga-input.icon.both svg.icon:last-child {
   right: 5px;
   transform: translate(0, -50%);
 }
 .ga-input.icon.left input {
   padding-left: calc(2em + 5px);
 }
-.ga-input.icon.left i.icon {
+.ga-input.icon.left i.icon, .ga-input.icon.left svg.icon {
   left: 5px;
   transform: translate(0, -50%);
 }
 .ga-input.icon.right input {
   padding-right: calc(2em + 5px);
 }
-.ga-input.icon.right i.icon {
+.ga-input.icon.right i.icon, .ga-input.icon.right svg.icon {
   right: 5px;
   transform: translate(0, -50%);
 }
-.ga-input.icon.link > i.icon {
+.ga-input.icon.link > i.icon, .ga-input.icon.link > svg.icon {
   pointer-events: auto;
   cursor: pointer;
 }
-.ga-input.icon.link > i.icon.round {
+.ga-input.icon.link > i.icon.round, .ga-input.icon.link > svg.icon.round {
   border-radius: 50%;
 }
-.ga-input.icon.link > i.icon:hover {
+.ga-input.icon.link > i.icon:hover, .ga-input.icon.link > svg.icon:hover {
   opacity: 1;
   background-color: #f8f8f8;
 }
@@ -3645,6 +3645,7 @@ button.ga-button {
 }
 
 .ga-checkbox {
+  color: var(--txt);
   text-align: left;
   cursor: pointer;
   position: relative;
@@ -3738,6 +3739,7 @@ button.ga-button {
 }
 
 .ga-switch {
+  color: var(--txt);
   display: inline-block;
   flex-shrink: 0;
 }
@@ -5722,11 +5724,11 @@ button.ga-button {
 .ga-tag.kbd.icon i, .ga-tag.label.icon i, .ga-tag.pointing.icon i {
   line-height: 1.8em;
 }
-.ga-tag.kbd i.icon.left, .ga-tag.label i.icon.left, .ga-tag.pointing i.icon.left {
+.ga-tag.kbd i.icon, .ga-tag.kbd svg.icon.left, .ga-tag.label i.icon, .ga-tag.label svg.icon.left, .ga-tag.pointing i.icon, .ga-tag.pointing svg.icon.left {
   margin-right: 0.4em;
   margin-left: -0.4em;
 }
-.ga-tag.kbd i.icon.right, .ga-tag.label i.icon.right, .ga-tag.pointing i.icon.right {
+.ga-tag.kbd i.icon, .ga-tag.kbd svg.icon.right, .ga-tag.label i.icon, .ga-tag.label svg.icon.right, .ga-tag.pointing i.icon, .ga-tag.pointing svg.icon.right {
   margin-left: 0.4em;
   margin-right: -0.4em;
 }
@@ -6294,7 +6296,7 @@ button.ga-button {
   padding: 0.2857142857em 0.4285714286em;
   border-radius: 1.1428571429em;
   background-color: var(--hover-suf);
-  /*color: #ffffff;*/
+  color: var(--txt);
   /*text-shadow: 0 0 2px #909090;*/
   position: absolute;
   z-index: 999;
@@ -6603,7 +6605,7 @@ button.ga-button {
 .ga-select-box .selected-item .default-text.has {
   color: #333;
 }
-.ga-select-box .selected-item > i.icon {
+.ga-select-box .selected-item > i.icon, .ga-select-box .selected-item > svg.icon {
   position: absolute;
   height: 2em;
   width: 2em;
@@ -6614,15 +6616,17 @@ button.ga-button {
   transform: translate(-5px, -50%);
   z-index: 10;
 }
-.ga-select-box .selected-item > i.icon:before {
+.ga-select-box .selected-item > i.icon:before, .ga-select-box .selected-item > svg.icon:before {
   position: absolute;
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
 }
-.ga-select-box.show .selected-item.right i.icon,
-.ga-select-box.show select + i.icon i.icon, .ga-select-box.open .selected-item.right i.icon,
-.ga-select-box.open select + i.icon i.icon {
+.ga-select-box.show .selected-item.right i.icon, .ga-select-box.show .selected-item.right svg.icon,
+.ga-select-box.show select + i.icon i.icon,
+.ga-select-box.show select + i.icon svg.icon, .ga-select-box.show select + svg.icon i.icon, .ga-select-box.show select + svg.icon svg.icon, .ga-select-box.open .selected-item.right i.icon, .ga-select-box.open .selected-item.right svg.icon,
+.ga-select-box.open select + i.icon i.icon,
+.ga-select-box.open select + i.icon svg.icon, .ga-select-box.open select + svg.icon i.icon, .ga-select-box.open select + svg.icon svg.icon {
   transform: translate(-5px, -50%) rotate(180deg);
 }
 .ga-select-box.show .select-menu, .ga-select-box.open .select-menu {
@@ -6639,6 +6643,7 @@ button.ga-button {
   display: none;
   position: absolute;
   background-color: var(--bgc);
+  color: var(--txt);
   z-index: 999;
   border: 1px solid var(--brd);
   border-radius: 0.2857142857em;
@@ -6729,12 +6734,12 @@ button.ga-button {
 .ga-select-box select:hover {
   border-color: #c0c4cc;
 }
-.ga-select-box select + i.icon {
+.ga-select-box select + i.icon, .ga-select-box select + svg.icon {
   top: 50%;
   transform: translate(-5px, -50%);
   opacity: 0.5;
 }
-.ga-select-box i.icon {
+.ga-select-box i.icon, .ga-select-box svg.icon {
   position: absolute;
   top: 0;
   right: 0;
@@ -6806,7 +6811,7 @@ button.ga-button {
   color: #909090;
   padding: 0;
 }
-.ga-list > .item i.icon {
+.ga-list > .item i.icon, .ga-list > .item svg.icon {
   margin-right: 10px;
 }
 .ga-list > .item .btn-set {
@@ -6967,6 +6972,7 @@ button.ga-button {
 }
 .ga-tabs .tab-menu .tab-item {
   flex-shrink: 0;
+  color: var(--txt);
   cursor: pointer;
   display: inline-block;
   padding: 0.8571428571em 1.2857142857em 0.8571428571em;
@@ -8388,13 +8394,13 @@ table.ga-table .ga-button {
   color: #909090;
   padding: 0;
 }
-.tree-branch .node-title i.icon {
+.tree-branch .node-title i.icon, .tree-branch .node-title svg.icon {
   width: 22px;
   aspect-ratio: 1;
   transition: transform 250ms;
   padding: 4px;
 }
-.tree-branch .node-title i.icon.expend-icon {
+.tree-branch .node-title i.icon.expend-icon, .tree-branch .node-title svg.icon.expend-icon {
   transform: rotate(-90deg);
 }
 .tree-branch .node-children {
@@ -9378,10 +9384,10 @@ table.ga-table .ga-button {
   cursor: pointer;
   padding: 0.8571428571em;
 }
-.ga-breadcrumb > li a i.icon.left, .ga-breadcrumb > li span i.icon.left {
+.ga-breadcrumb > li a i.icon.left, .ga-breadcrumb > li a svg.icon.left, .ga-breadcrumb > li span i.icon.left, .ga-breadcrumb > li span svg.icon.left {
   margin-right: 4px;
 }
-.ga-breadcrumb > li a i.icon.right, .ga-breadcrumb > li span i.icon.right {
+.ga-breadcrumb > li a i.icon.right, .ga-breadcrumb > li a svg.icon.right, .ga-breadcrumb > li span i.icon.right, .ga-breadcrumb > li span svg.icon.right {
   margin-left: 4px;
 }
 .ga-breadcrumb.round > li a {

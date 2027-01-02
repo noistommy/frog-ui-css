@@ -10,6 +10,7 @@ $tabsItemPadding: $buttonPadding;
     overflow-x: auto;
     .tab-item {
       flex-shrink: 0;
+      color: var(--txt);
       cursor: pointer;
       display: inline-block;
       padding: $tabsItemPadding;

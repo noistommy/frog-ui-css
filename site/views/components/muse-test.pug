@@ -38,3 +38,65 @@ block contents
                             label.ga-checkbox
                                 input(type='checkbox')
                                 | Checkbox label
+                h4.contents-title 상위 color 영향 (primary 버튼 안)
+                .ga-segment.float.round-m.attached
+                    .contents-wrapper(style='border:1px dashed #ccc; padding:16px;')
+                        p primary 버튼 + badge / tag / checkbox
+                        button.ga-button.primary(style='position:relative; margin-right:24px;') Primary
+                            span.ga-badge 3
+                        button.ga-button.primary(style='margin-right:24px;') Primary
+                            span.ga-tag.label Tag
+                        .ga-button.primary(style='margin-right:24px;')
+                            label.ga-checkbox
+                                input(type='checkbox')
+                                | Checkbox
+                        hr
+                        p 어두운 배경 + tabs
+                        div(style='background:#222; color:#fff; padding:16px;')
+                            .ga-tabs
+                                .tab-menu
+                                    .tab-item.active Active
+                                    .tab-item Tab 2
+                                    .tab-item Tab 3
+                h4.contents-title 상위 color 영향 (switch / selectbox 메뉴)
+                .ga-segment.float.round-m.attached
+                    .contents-wrapper(style='border:1px dashed #ccc; padding:16px;')
+                        p 어두운 배경 + switch 라벨
+                        div(style='background:#222; color:#fff; padding:16px;')
+                            label.ga-switch.slide(data-label='Label Text')
+                                input(type='checkbox', checked)
+                                span.switch
+                        hr
+                        p 어두운 배경 + selectbox dropdown (클릭해서 메뉴 열기)
+                        div(style='background:#222; color:#fff; padding:16px; min-height:220px;')
+                            .ga-select-box.dropdown(fr-collapse)
+                                .selected-item
+                                    .default-text option 1
+                                        i.icon.xi-angle-down
+                                .select-menu
+                                    .ga-list.selection.bg(fr-select)
+                                        .item.option-item option 1
+                                        .item.option-item option 2
+                                        .item.option-item option 3
+                h4.contents-title 버튼 with icon (svg.icon)
+                .ga-segment.float.round-m.attached
+                    .contents-wrapper(style='border:1px dashed #ccc; padding:16px; display:flex; gap:8px; flex-wrap:wrap; align-items:center;')
+                        button.ga-button.primary
+                            svg.icon(viewBox='0 0 24 24' width='16' height='16' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round')
+                                circle(cx='12' cy='12' r='9')
+                                path(d='m8.5 12.2 2.4 2.4 4.6-5')
+                            | 확인
+                        button.ga-button
+                            svg.icon(viewBox='0 0 24 24' width='16' height='16' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round')
+                                path(d='M12 5v14M5 12h14')
+                            | 추가
+                        button.ga-button.round
+                            svg.icon(viewBox='0 0 24 24' width='16' height='16' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round')
+                                path(d='m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.6 9.7l5.8-.8Z')
+                            | 즐겨찾기
+                        button.ga-button.icon.primary
+                            svg.icon(viewBox='0 0 24 24' width='16' height='16' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round')
+                                path(d='m6 6 12 12M18 6 6 18')
+                        button.ga-button
+                            i.icon.xi-check
+                            | 기존 i.icon 비교

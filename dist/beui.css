@@ -2164,7 +2164,7 @@ h5, .h5 {
 .be-button.compact.icon {
   padding: 0.4285714286em;
 }
-.be-button i.icon {
+.be-button i.icon, .be-button svg.icon {
   margin: 0;
   text-align: center;
   font-size: 1em;
@@ -3178,19 +3178,19 @@ button.be-button {
 .be-input input:focus::placeholder, .be-input textarea:focus::placeholder, .be-input .input:focus::placeholder {
   opacity: 1;
 }
-.be-input input:focus + i.icon.clear-btn, .be-input textarea:focus + i.icon.clear-btn, .be-input .input:focus + i.icon.clear-btn {
+.be-input input:focus + i.icon, .be-input input:focus + svg.icon.clear-btn, .be-input textarea:focus + i.icon, .be-input textarea:focus + svg.icon.clear-btn, .be-input .input:focus + i.icon, .be-input .input:focus + svg.icon.clear-btn {
   pointer-events: auto;
   border-radius: 50%;
   background-color: var(--base-color);
   opacity: 1;
   z-index: 100;
 }
-.be-input input:focus + i.icon.clear-btn.disabled, .be-input textarea:focus + i.icon.clear-btn.disabled, .be-input .input:focus + i.icon.clear-btn.disabled {
+.be-input input:focus + i.icon.disabled, .be-input input:focus + svg.icon.clear-btn.disabled, .be-input textarea:focus + i.icon.disabled, .be-input textarea:focus + svg.icon.clear-btn.disabled, .be-input .input:focus + i.icon.disabled, .be-input .input:focus + svg.icon.clear-btn.disabled {
   pointer-events: none;
   color: var(--base-hover-color);
   opacity: 1;
 }
-.be-input input:focus + i.icon.clear-btn:hover, .be-input textarea:focus + i.icon.clear-btn:hover, .be-input .input:focus + i.icon.clear-btn:hover {
+.be-input input:focus + i.icon:hover, .be-input input:focus + svg.icon.clear-btn:hover, .be-input textarea:focus + i.icon:hover, .be-input textarea:focus + svg.icon.clear-btn:hover, .be-input .input:focus + i.icon:hover, .be-input .input:focus + svg.icon.clear-btn:hover {
   opacity: 1;
 }
 .be-input input:focus ~ .be-button, .be-input textarea:focus ~ .be-button, .be-input .input:focus ~ .be-button {
@@ -3302,7 +3302,7 @@ button.be-button {
   right: 0;
   transform: translate(-50%, -50%);
 }
-.be-input.icon > i.icon {
+.be-input.icon > i.icon, .be-input.icon > svg.icon {
   pointer-events: none;
   position: absolute;
   height: 2em;
@@ -3312,13 +3312,13 @@ button.be-button {
   top: 50%;
   transform: translateY(-50%);
 }
-.be-input.icon > i.icon:before {
+.be-input.icon > i.icon:before, .be-input.icon > svg.icon:before {
   position: absolute;
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
 }
-.be-input.icon > i.icon.clear-btn {
+.be-input.icon > i.icon.clear-btn, .be-input.icon > svg.icon.clear-btn {
   right: 5px;
   transform: translate(0, -50%);
   font-size: 12px;
@@ -3329,36 +3329,36 @@ button.be-button {
   padding-left: calc(2em + 5px) !important;
   padding-right: calc(2em + 5px) !important;
 }
-.be-input.icon.both i.icon:first-child {
+.be-input.icon.both i.icon:first-child, .be-input.icon.both svg.icon:first-child {
   left: 5px;
   transform: translate(0, -50%);
 }
-.be-input.icon.both i.icon:last-child {
+.be-input.icon.both i.icon:last-child, .be-input.icon.both svg.icon:last-child {
   right: 5px;
   transform: translate(0, -50%);
 }
 .be-input.icon.left input {
   padding-left: calc(2em + 5px);
 }
-.be-input.icon.left i.icon {
+.be-input.icon.left i.icon, .be-input.icon.left svg.icon {
   left: 5px;
   transform: translate(0, -50%);
 }
 .be-input.icon.right input {
   padding-right: calc(2em + 5px);
 }
-.be-input.icon.right i.icon {
+.be-input.icon.right i.icon, .be-input.icon.right svg.icon {
   right: 5px;
   transform: translate(0, -50%);
 }
-.be-input.icon.link > i.icon {
+.be-input.icon.link > i.icon, .be-input.icon.link > svg.icon {
   pointer-events: auto;
   cursor: pointer;
 }
-.be-input.icon.link > i.icon.round {
+.be-input.icon.link > i.icon.round, .be-input.icon.link > svg.icon.round {
   border-radius: 50%;
 }
-.be-input.icon.link > i.icon:hover {
+.be-input.icon.link > i.icon:hover, .be-input.icon.link > svg.icon:hover {
   opacity: 1;
   background-color: #f8f8f8;
 }
@@ -3646,6 +3646,7 @@ button.be-button {
 }
 
 .be-checkbox {
+  color: var(--txt);
   text-align: left;
   cursor: pointer;
   position: relative;
@@ -3739,6 +3740,7 @@ button.be-button {
 }
 
 .be-switch {
+  color: var(--txt);
   display: inline-block;
   flex-shrink: 0;
 }
@@ -5723,11 +5725,11 @@ button.be-button {
 .be-tag.kbd.icon i, .be-tag.label.icon i, .be-tag.pointing.icon i {
   line-height: 1.8em;
 }
-.be-tag.kbd i.icon.left, .be-tag.label i.icon.left, .be-tag.pointing i.icon.left {
+.be-tag.kbd i.icon, .be-tag.kbd svg.icon.left, .be-tag.label i.icon, .be-tag.label svg.icon.left, .be-tag.pointing i.icon, .be-tag.pointing svg.icon.left {
   margin-right: 0.4em;
   margin-left: -0.4em;
 }
-.be-tag.kbd i.icon.right, .be-tag.label i.icon.right, .be-tag.pointing i.icon.right {
+.be-tag.kbd i.icon, .be-tag.kbd svg.icon.right, .be-tag.label i.icon, .be-tag.label svg.icon.right, .be-tag.pointing i.icon, .be-tag.pointing svg.icon.right {
   margin-left: 0.4em;
   margin-right: -0.4em;
 }
@@ -6295,7 +6297,7 @@ button.be-button {
   padding: 0.2857142857em 0.4285714286em;
   border-radius: 1.1428571429em;
   background-color: var(--hover-suf);
-  /*color: #ffffff;*/
+  color: var(--txt);
   /*text-shadow: 0 0 2px #909090;*/
   position: absolute;
   z-index: 999;
@@ -6604,7 +6606,7 @@ button.be-button {
 .be-select-box .selected-item .default-text.has {
   color: #333;
 }
-.be-select-box .selected-item > i.icon {
+.be-select-box .selected-item > i.icon, .be-select-box .selected-item > svg.icon {
   position: absolute;
   height: 2em;
   width: 2em;
@@ -6615,15 +6617,17 @@ button.be-button {
   transform: translate(-5px, -50%);
   z-index: 10;
 }
-.be-select-box .selected-item > i.icon:before {
+.be-select-box .selected-item > i.icon:before, .be-select-box .selected-item > svg.icon:before {
   position: absolute;
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
 }
-.be-select-box.show .selected-item.right i.icon,
-.be-select-box.show select + i.icon i.icon, .be-select-box.open .selected-item.right i.icon,
-.be-select-box.open select + i.icon i.icon {
+.be-select-box.show .selected-item.right i.icon, .be-select-box.show .selected-item.right svg.icon,
+.be-select-box.show select + i.icon i.icon,
+.be-select-box.show select + i.icon svg.icon, .be-select-box.show select + svg.icon i.icon, .be-select-box.show select + svg.icon svg.icon, .be-select-box.open .selected-item.right i.icon, .be-select-box.open .selected-item.right svg.icon,
+.be-select-box.open select + i.icon i.icon,
+.be-select-box.open select + i.icon svg.icon, .be-select-box.open select + svg.icon i.icon, .be-select-box.open select + svg.icon svg.icon {
   transform: translate(-5px, -50%) rotate(180deg);
 }
 .be-select-box.show .select-menu, .be-select-box.open .select-menu {
@@ -6640,6 +6644,7 @@ button.be-button {
   display: none;
   position: absolute;
   background-color: var(--bgc);
+  color: var(--txt);
   z-index: 999;
   border: 1px solid var(--brd);
   border-radius: 0.2857142857em;
@@ -6730,12 +6735,12 @@ button.be-button {
 .be-select-box select:hover {
   border-color: #c0c4cc;
 }
-.be-select-box select + i.icon {
+.be-select-box select + i.icon, .be-select-box select + svg.icon {
   top: 50%;
   transform: translate(-5px, -50%);
   opacity: 0.5;
 }
-.be-select-box i.icon {
+.be-select-box i.icon, .be-select-box svg.icon {
   position: absolute;
   top: 0;
   right: 0;
@@ -6807,7 +6812,7 @@ button.be-button {
   color: #909090;
   padding: 0;
 }
-.be-list > .item i.icon {
+.be-list > .item i.icon, .be-list > .item svg.icon {
   margin-right: 10px;
 }
 .be-list > .item .btn-set {
@@ -6968,6 +6973,7 @@ button.be-button {
 }
 .be-tabs .tab-menu .tab-item {
   flex-shrink: 0;
+  color: var(--txt);
   cursor: pointer;
   display: inline-block;
   padding: 0.8571428571em 1.2857142857em 0.8571428571em;
@@ -9041,13 +9047,13 @@ table.be-table .be-button {
   color: #909090;
   padding: 0;
 }
-.tree-branch .node-title i.icon {
+.tree-branch .node-title i.icon, .tree-branch .node-title svg.icon {
   width: 22px;
   aspect-ratio: 1;
   transition: transform 250ms;
   padding: 4px;
 }
-.tree-branch .node-title i.icon.expend-icon {
+.tree-branch .node-title i.icon.expend-icon, .tree-branch .node-title svg.icon.expend-icon {
   transform: rotate(-90deg);
 }
 .tree-branch .node-children {
@@ -9620,10 +9626,10 @@ table.be-table .be-button {
   cursor: pointer;
   padding: 0.8571428571em;
 }
-.be-breadcrumb > li a i.icon.left, .be-breadcrumb > li span i.icon.left {
+.be-breadcrumb > li a i.icon.left, .be-breadcrumb > li a svg.icon.left, .be-breadcrumb > li span i.icon.left, .be-breadcrumb > li span svg.icon.left {
   margin-right: 4px;
 }
-.be-breadcrumb > li a i.icon.right, .be-breadcrumb > li span i.icon.right {
+.be-breadcrumb > li a i.icon.right, .be-breadcrumb > li a svg.icon.right, .be-breadcrumb > li span i.icon.right, .be-breadcrumb > li span svg.icon.right {
   margin-left: 4px;
 }
 .be-breadcrumb.round > li a {

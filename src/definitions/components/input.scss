@@ -44,7 +44,7 @@ $iconAreaOffset: 5px;
         &::placeholder {
           opacity: 1;
         }
-        & + i.icon.clear-btn {
+        & + i.icon, & + svg.icon.clear-btn {
           pointer-events: auto;
           border-radius: 50%;
           background-color: var(--base-color);
@@ -183,7 +183,7 @@ $iconAreaOffset: 5px;
       }
     }
     &.icon {
-      > i.icon {
+      > i.icon, > svg.icon {
         pointer-events: none;
         position: absolute;
         height: $iconAreaSize;
@@ -211,7 +211,7 @@ $iconAreaOffset: 5px;
           padding-left: calc($iconAreaSize + $iconAreaOffset) !important;
           padding-right: calc($iconAreaSize + $iconAreaOffset) !important;
         }
-        i.icon {
+        i.icon, svg.icon {
           &:first-child {
             left: $iconAreaOffset;
             transform: translate(0, -50%);
@@ -224,20 +224,20 @@ $iconAreaOffset: 5px;
       }
       &.left {
         input {padding-left: calc($iconAreaSize + $iconAreaOffset);}
-        i.icon {
+        i.icon, svg.icon {
           left: $iconAreaOffset;
           transform: translate(0, -50%);
         }
       }
       &.right {
         input {padding-right: calc($iconAreaSize + $iconAreaOffset);}
-        i.icon {
+        i.icon, svg.icon {
           right: $iconAreaOffset;
           transform: translate(0, -50%);
         }
       }
       &.link {
-        > i.icon {
+        > i.icon, > svg.icon {
           pointer-events: auto;
           cursor: pointer;
           &.round {

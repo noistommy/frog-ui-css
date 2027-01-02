@@ -1,6 +1,7 @@
 @use 'sass:color';
 
 .#{$ns}-switch {
+  color: var(--txt);
   display: inline-block;
   flex-shrink: 0;
   input {
